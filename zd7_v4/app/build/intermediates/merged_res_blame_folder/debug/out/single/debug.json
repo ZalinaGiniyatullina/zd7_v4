@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\User0726\\.gradle\\daemon\\8.2\\ru.student.zd7_v4.app-merged_res-59:\\layout_carousel_view.xml.flat",
+        "source": "C:\\Users\\User0726\\.gradle\\daemon\\8.2\\ru.student.zd7_v4.app-main-61:\\layout\\carousel_view.xml"
+    },
+    {
+        "merged": "C:\\Users\\User0726\\.gradle\\daemon\\8.2\\ru.student.zd7_v4.app-merged_res-59:\\xml_carousel_scene.xml.flat",
+        "source": "C:\\Users\\User0726\\.gradle\\daemon\\8.2\\ru.student.zd7_v4.app-main-61:\\xml\\carousel_scene.xml"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ru.student.zd7_v4.app-merged_res-59:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "ru.student.zd7_v4.app-main-61:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    }
+]

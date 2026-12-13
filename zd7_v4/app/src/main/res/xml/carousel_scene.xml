@@ -1,0 +1,30 @@
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:motion="http://schemas.android.com/apk/res-auto">
+    <Transition
+        motion:constraintSetStart="@id/start"
+        motion:constraintSetEnd="@id/end"
+        motion:duration="1200"
+        motion:autoTransition="animateToEnd">
+        <OnSwipe motion:touchAnchorId="@id/carouselTitle"
+            motion:touchAnchorSide="middle"
+            motion:dragDirection="dragLeft" />
+    </Transition>
+    <ConstraintSet android:id="@+id/start">
+        <Constraint android:id="@id/carouselTitle"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            android:alpha="0.5" />
+    </ConstraintSet>
+    <ConstraintSet android:id="@+id/end">
+        <Constraint android:id="@id/carouselTitle"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            android:alpha="1" />
+    </ConstraintSet>
+</MotionScene>
